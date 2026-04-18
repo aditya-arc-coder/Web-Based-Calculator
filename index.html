@@ -1,0 +1,53 @@
+<!---
+Web Based Calculator using HTML,CSS & JavaScript-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Web Based Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div>
+    <h3>Web Calculator</h3>
+    <table>
+        <tr>
+            <textarea id="answerarea"></textarea>
+        </tr>
+        <tr>
+            <td><button onclick="myAppend('7')">7</button></td>
+            <td><button onclick="myAppend('8')">8</button></td>
+            <td><button onclick="myAppend('9')">9</button></td>
+            <td><button style="background-color: lightblue;" onclick="myAppend('^')" id ="operator">^</button></td>
+            <td><button style="background-color: lightblue;" onclick="myAppend('%')" id ="operator">%</button></td>
+
+        </tr>
+        <tr>
+            <td><button onclick="myAppend('4')">4</button></td>
+            <td><button onclick="myAppend('5')">5</button></td>
+            <td><button onclick="myAppend('6')">6</button></td>
+            <td><button style="background-color: gainsboro;" onclick="myAppend('*')" id ="operator">*</button></td>
+            <td><button style="background-color: gainsboro;" onclick="myAppend('/')" id ="operator">/</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="myAppend('1')">1</button></td>
+            <td><button onclick="myAppend('2')">2</button></td>
+            <td><button onclick="myAppend('3')">3</button></td>
+            <td><button style="background-color: gainsboro;" onclick="myAppend('-')" id ="operator">-</button></td> 
+            <td rowspan="2">
+                <button style="height: 100px; background-color: aqua;" onclick="calculate()" id= "equals">=</button>
+            </td>
+
+        </tr>
+        <tr>
+            <td><button style="background-color: burlywood;" onclick="clearAnswer()" id ="clear">C</button></td>
+            <td><button onclick="myAppend('0')">0</button></td>
+            <td><button onclick="myAppend('.')">.</button></td>
+            <td><button style="background-color: gainsboro;" onclick="myAppend('+')" id ="operator">+</button></td>
+        </tr>
+    </table>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
